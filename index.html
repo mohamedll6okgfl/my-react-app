@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Freelance developer portfolio — crafting modern web applications, mobile apps, and digital solutions. Let's build something amazing together.">
+    <title>Dev Portfolio — Freelance Developer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style type="text/tailwindcss">
+        @theme {
+            --color-bg-primary: #0a0a0f;
+            --color-bg-card: rgba(255, 255, 255, 0.03);
+            --color-border-subtle: rgba(255, 255, 255, 0.06);
+            --color-border-hover: rgba(255, 255, 255, 0.12);
+            --color-text-primary: #f0f0f5;
+            --color-text-secondary: #8a8a9b;
+            --color-text-muted: #55556a;
+            --color-accent-1: #6c63ff;
+            --color-accent-2: #00d4aa;
+            --color-accent-3: #ff6b9d;
+            --color-accent-4: #ffa94d;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+    <div class="fixed rounded-full pointer-events-none z-0" style="width:600px;height:600px;background:rgba(108,99,255,0.12);top:-200px;right:-100px;filter:blur(120px);animation:orbFloat 20s ease-in-out infinite;"></div>
+    <div class="fixed rounded-full pointer-events-none z-0" style="width:500px;height:500px;background:rgba(0,212,170,0.08);bottom:-150px;left:-100px;filter:blur(120px);animation:orbFloat 20s ease-in-out infinite -7s;"></div>
+    <div class="fixed rounded-full pointer-events-none z-0" style="width:400px;height:400px;background:rgba(255,107,157,0.06);top:50%;left:50%;transform:translate(-50%,-50%);filter:blur(120px);animation:orbFloat 20s ease-in-out infinite -14s;"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-[1000] transition-all" style="padding:1rem 2rem;" id="navbar">
+        <div class="flex items-center justify-between" style="max-width:1200px;margin:0 auto;">
+            <a href="index.html" class="no-underline gradient-text-primary" style="font-family:'JetBrains Mono',monospace;font-size:1.25rem;font-weight:600;letter-spacing:-0.5px;">&lt;dev /&gt;</a>
+            <ul class="flex list-none nav-menu" style="gap:2rem;" id="nav-links">
+                <li><a href="index.html" class="no-underline relative nav-link nav-link-active" style="color:#f0f0f5;font-size:0.875rem;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;transition:color 0.2s;">Home</a></li>
+                <li><a href="bio.html" class="no-underline relative nav-link" style="color:#8a8a9b;font-size:0.875rem;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;transition:color 0.2s;">About</a></li>
+                <li><a href="services.html" class="no-underline relative nav-link" style="color:#8a8a9b;font-size:0.875rem;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;transition:color 0.2s;">Services</a></li>
+                <li><a href="contact.html" class="no-underline relative nav-link" style="color:#8a8a9b;font-size:0.875rem;font-weight:500;letter-spacing:0.5px;text-transform:uppercase;transition:color 0.2s;">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="no-underline text-white nav-cta-btn" style="padding:0.5rem 1.25rem;background:linear-gradient(135deg,#6c63ff,#00d4aa);font-size:0.8125rem;font-weight:600;border-radius:8px;letter-spacing:0.5px;text-transform:uppercase;transition:all 0.2s;box-shadow:0 4px 15px rgba(108,99,255,0.3);">Hire Me</a>
+            <button class="hidden bg-transparent border-none cursor-pointer nav-toggle-btn" style="padding:4px;flex-direction:column;gap:5px;" id="nav-toggle" aria-label="Toggle navigation">
+                <span style="width:24px;height:2px;background:#f0f0f5;border-radius:2px;"></span>
+                <span style="width:24px;height:2px;background:#f0f0f5;border-radius:2px;"></span>
+                <span style="width:24px;height:2px;background:#f0f0f5;border-radius:2px;"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center relative z-[1]" style="padding:8rem 2rem 4rem;" id="hero">
+        <div class="w-full grid items-center" style="max-width:1200px;margin:0 auto;grid-template-columns:1fr 1fr;gap:4rem;">
+            <div>
+                <div class="inline-flex items-center" style="gap:0.5rem;padding:0.4rem 1rem;background:rgba(108,99,255,0.1);border:1px solid rgba(108,99,255,0.2);border-radius:100px;font-size:0.8125rem;font-weight:500;color:#6c63ff;margin-bottom:1.5rem;animation:fadeInUp 0.8s ease-out;">
+                    <span style="width:8px;height:8px;background:#00d4aa;border-radius:50%;animation:pulse 2s ease-in-out infinite;"></span>
+                    Available for freelance work
+                </div>
+                <h1 style="font-size:clamp(2.5rem,5vw,4rem);font-weight:800;line-height:1.1;letter-spacing:-1.5px;margin-bottom:1.5rem;animation:fadeInUp 0.8s ease-out 0.1s both;">
+                    I build <span class="gradient-text">digital experiences</span> that matter.
+                </h1>
+                <p style="font-size:1.125rem;color:#8a8a9b;line-height:1.8;max-width:520px;margin-bottom:2rem;animation:fadeInUp 0.8s ease-out 0.2s both;">
+                    Freelance full-stack developer passionate about transforming ideas into elegant, 
+                    high-performance web and mobile applications. Let's create something exceptional together.
+                </p>
+                <div class="flex flex-wrap" style="gap:1rem;animation:fadeInUp 0.8s ease-out 0.3s both;">
+                    <a href="contact.html" class="inline-flex items-center no-underline text-white" style="gap:0.5rem;padding:0.875rem 2rem;border-radius:8px;font-size:0.9375rem;font-weight:600;background:linear-gradient(135deg,#6c63ff,#00d4aa);box-shadow:0 4px 20px rgba(108,99,255,0.35);transition:all 0.2s;">
+                        <span>💬</span> Let's Talk
+                    </a>
+                    <a href="services.html" class="inline-flex items-center no-underline" style="gap:0.5rem;padding:0.875rem 2rem;border-radius:8px;font-size:0.9375rem;font-weight:600;color:#f0f0f5;background:transparent;border:1px solid rgba(255,255,255,0.06);transition:all 0.2s;">
+                        <span>⚡</span> View Services
+                    </a>
+                </div>
+                <div class="flex" style="gap:2.5rem;margin-top:3rem;animation:fadeInUp 0.8s ease-out 0.5s both;">
+                    <div>
+                        <div class="gradient-text-primary" style="font-size:1.75rem;font-weight:800;" data-count="50">0+</div>
+                        <div style="font-size:0.8125rem;color:#55556a;text-transform:uppercase;letter-spacing:1px;">Projects</div>
+                    </div>
+                    <div>
+                        <div class="gradient-text-primary" style="font-size:1.75rem;font-weight:800;" data-count="5">0+</div>
+                        <div style="font-size:0.8125rem;color:#55556a;text-transform:uppercase;letter-spacing:1px;">Years Exp</div>
+                    </div>
+                    <div>
+                        <div class="gradient-text-primary" style="font-size:1.75rem;font-weight:800;" data-count="30">0+</div>
+                        <div style="font-size:0.8125rem;color:#55556a;text-transform:uppercase;letter-spacing:1px;">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center items-center" style="animation:fadeInUp 0.8s ease-out 0.4s both;">
+                <div class="relative" style="width:380px;height:380px;">
+                    <div class="absolute inset-0 rounded-full avatar-ring" style="animation:spinSlow 12s linear infinite;"></div>
+                    <div class="absolute rounded-full avatar-ring" style="inset:-15px;opacity:0.4;animation:spinSlow 18s linear infinite reverse;"></div>
+                    <div class="w-full h-full rounded-full flex items-center justify-center relative overflow-hidden" style="background:linear-gradient(135deg,rgba(108,99,255,0.08),rgba(0,212,170,0.04));border:1px solid rgba(255,255,255,0.06);">
+                        <div style="font-family:'JetBrains Mono',monospace;font-size:1rem;color:#00d4aa;opacity:0.15;position:absolute;inset:20px;overflow:hidden;line-height:1.6;word-break:break-all;">const developer = { passion: "building", focus: "quality", goal: "impact" }; function createSolution(problem) { return analyze(problem).then(design).then(build).then(deploy); } // Clean code is not written by following rules. // You know you are working on clean code when each routine you read turns out to be pretty much what you expected. async function buildDream(idea) { const plan = await strategize(idea); return implement(plan); }</div>
+                        <span class="relative z-[1]" style="font-size:6rem;filter:drop-shadow(0 0 30px rgba(108,99,255,0.5));">👨‍💻</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="relative z-[1] overflow-hidden" style="padding:3rem 0;border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06);">
+        <div class="flex" id="marquee" style="gap:3rem;animation:marquee 30s linear infinite;">
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">WEB DEVELOPMENT <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">MOBILE APPS <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">API DESIGN <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">UI/UX DESIGN <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">CLOUD SOLUTIONS <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">CONSULTING <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">WEB DEVELOPMENT <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">MOBILE APPS <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">API DESIGN <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">UI/UX DESIGN <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">CLOUD SOLUTIONS <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+            <div class="flex items-center whitespace-nowrap" style="font-size:1.5rem;font-weight:800;color:#55556a;gap:3rem;">CONSULTING <span style="width:8px;height:8px;border-radius:50%;background:#6c63ff;flex-shrink:0;"></span></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="relative z-[1]" style="padding:2rem;border-top:1px solid rgba(255,255,255,0.06);">
+        <div class="flex justify-between items-center" style="max-width:1200px;margin:0 auto;">
+            <p style="font-size:0.875rem;color:#55556a;">
+                © 2026 <a href="index.html" class="no-underline" style="color:#6c63ff;">&lt;dev /&gt;</a> — Crafted with ☕ and code.
+            </p>
+            <div class="flex" style="gap:1.5rem;">
+                <a href="index.html" class="no-underline" style="color:#55556a;font-size:0.875rem;transition:color 0.2s;">Home</a>
+                <a href="bio.html" class="no-underline" style="color:#55556a;font-size:0.875rem;transition:color 0.2s;">About</a>
+                <a href="services.html" class="no-underline" style="color:#55556a;font-size:0.875rem;transition:color 0.2s;">Services</a>
+                <a href="contact.html" class="no-underline" style="color:#55556a;font-size:0.875rem;transition:color 0.2s;">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+
+</body>
+</html>
